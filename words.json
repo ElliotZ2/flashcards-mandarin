@@ -2329,6 +2329,81 @@
           "english": "difficult"
         }
       ]
+    },
+    {
+      "name": "L7D2",
+      "words": [
+        {
+          "chinese": "平常",
+          "pinyin": "píngcháng",
+          "english": "usually"
+        },
+        {
+          "chinese": "这么",
+          "pinyin": "zhème",
+          "english": "so; this"
+        },
+        {
+          "chinese": "早",
+          "pinyin": "zǎo",
+          "english": "early"
+        },
+        {
+          "chinese": "早上",
+          "pinyin": "zǎoshang",
+          "english": "Morning"
+        },
+        {
+          "chinese": "功课",
+          "pinyin": "gōngkè",
+          "english": "homework; schoolwork"
+        },
+        {
+          "chinese": "大家",
+          "pinyin": "dàjiā",
+          "english": "everybody"
+        },
+        {
+          "chinese": "上课",
+          "pinyin": "shàngkè",
+          "english": "to go to a class; to start a class; to be in class"
+        },
+        {
+          "chinese": "开始",
+          "pinyin": "kāishǐ",
+          "english": "to begin, to start; beginning"
+        },
+        {
+          "chinese": "念",
+          "pinyin": "niàn",
+          "english": "to read aloud"
+        },
+        {
+          "chinese": "课文",
+          "pinyin": "kèwén",
+          "english": "text of a lesson"
+        },
+        {
+          "chinese": "录音",
+          "pinyin": "lùyīn",
+          "english": "sound recording; to record"
+        },
+        {
+          "chinese": "学习",
+          "pinyin": "xuéxí",
+          "english": "to study; to learn"
+        },
+        {
+          "chinese": "帅",
+          "pinyin": "shuài",
+          "english": "handsome"
+        },
+        {
+          "chinese": "酷",
+          "pinyin": "kù",
+          "english": "cool"
+        }
+      ]
     }
   ]
 }
